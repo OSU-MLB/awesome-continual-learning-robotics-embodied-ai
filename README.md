@@ -33,6 +33,7 @@ If you find this collection useful, please consider citing our survey:
 
 ## 📢 News & Updates
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - **[2026.02.11]**: Initial collection added!
 
 ---
